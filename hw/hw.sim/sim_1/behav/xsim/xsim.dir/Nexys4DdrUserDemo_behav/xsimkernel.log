@@ -1,0 +1,7 @@
+Running: xsim.dir/Nexys4DdrUserDemo_behav/xsimk.exe -simmode gui -wdb Nexys4DdrUserDemo_behav.wdb -simrunnum 0 -socket 3619
+Design successfully loaded
+Design Loading Memory Usage: 73836 KB (Peak: 73836 KB)
+Design Loading CPU Usage: 218 ms
+Simulation completed
+Simulation Memory Usage: 88508 KB (Peak: 88508 KB)
+Simulation CPU Usage: 639 ms

@@ -1,0 +1,127 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Jan 13 12:27:30 2026
+| Host         : zhijing running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Nexys4DdrUserDemo_control_sets_placed.rpt
+| Design       : Nexys4DdrUserDemo
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    49 |
+|    Minimum number of control sets                        |    49 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   163 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    49 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     9 |
+| >= 6 to < 8        |     4 |
+| >= 8 to < 10       |     8 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |     3 |
+| >= 14 to < 16      |     2 |
+| >= 16              |    20 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              82 |           35 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             166 |           56 |
+| Yes          | No                    | No                     |             132 |           50 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             449 |          165 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------------------------+----------------------------------------------------------------------------+---------------------------------------------------------------+------------------+----------------+--------------+
+|          Clock Signal          |                                Enable Signal                               |                        Set/Reset Signal                       | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------------------------+----------------------------------------------------------------------------+---------------------------------------------------------------+------------------+----------------+--------------+
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_UartTx/tx_reg_i_2_n_0                                                 | Inst_UartTx/tx_reg_i_1_n_0                                    |                1 |              1 |         1.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[0]_1[0]                         | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[0][6]_i_1_n_0      |                2 |              4 |         2.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/sel                                     | Inst_AccelerometerCtl/ADXL_Control/Reset_Cnt_Num_Reads        |                1 |              4 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_GameTimer/minutes_count[6]_i_1_n_0                  | Inst_TiltMazeGame/generate_new_goal                           |                2 |              4 |         2.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/FSM_sequential_StC_Adxl_Ctrl[3]_i_1_n_0 | Inst_AccelerometerCtl/RESET_INT_reg_n_0                       |                2 |              4 |         2.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_UartTx/bit_index[0]                                                   | Inst_UartTx/tx_reg_i_1_n_0                                    |                2 |              4 |         2.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/char_index[4]_i_1_n_0                              | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                2 |              5 |         2.50 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[1][6]_i_2_n_0                   | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[1]0_in[7]          |                1 |              5 |         5.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_GameTimer/seconds_count[5]_i_2_n_0                  | Inst_TiltMazeGame/Inst_GameTimer/seconds_count[5]_i_1_n_0     |                2 |              5 |         2.50 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_RandomGoalGenerator/attempt_counter[4]_i_1_n_0      | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                1 |              5 |         5.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[2]_0[0]                         | Inst_AccelerometerCtl/ADXL_Control/Cmd_Reg[2][7]              |                1 |              6 |         6.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/D_Send[6]_i_1_n_0                       | Inst_AccelerometerCtl/RESET_INT_reg_n_0                       |                1 |              7 |         7.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/UART_TX_DATA[6]_i_1_n_0                            | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                3 |              7 |         2.33 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_VGA/SR[0]                                                |                6 |              7 |         1.17 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_AccelerometerCtl/RESET_INT_reg_n_0                       |                3 |              8 |         2.67 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_VgaTextOverlay/CharRom_inst/RED_O0                       |                2 |              8 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/SPI_Interface/MOSI_REG[7]_i_1_n_0       |                                                               |                2 |              8 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/SPI_Interface/SHIFT_TICK_IN             |                                                               |                1 |              8 |         8.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/SPI_Interface/EN_LOAD_DOUT              |                                                               |                3 |              8 |         2.67 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_AccelerometerCtl/ADXL_Control/SPI_Interface/SCLK_2X_DIV0 |                3 |              9 |         3.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/UART_TX_START_reg_10                               | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                3 |              9 |         3.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_UartTx/shift_reg[8]_i_1_n_0                                           |                                                               |                2 |              9 |         4.50 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_AccelerometerCtl/ADXL_Control/Cnt_SS_Inactive0           |                3 |             10 |         3.33 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_VGA/eqOp54_in                                            |                3 |             11 |         3.67 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[0]                                | Inst_TiltMazeGame/Inst_BallPhysics/vel_x[11]_i_1_n_0          |                3 |             12 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[0]                                | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[11]_i_1_n_0          |                3 |             12 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_VGA/eqOp54_in                                                         | Inst_VGA/v_cntr_reg0                                          |                3 |             12 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_UartTx/baud_counter[0]_i_1_n_0                           |                4 |             14 |         3.50 |
+|  Inst_ClkGen/inst/clk_100MHz_o | uart_led_counter[23]_i_2_n_0                                               | Inst_AccelUartFormatter/UART_TX_START_reg_9                   |                7 |             15 |         2.14 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_AccelerometerCtl/ADXL_Control/Sample_Rate_Div[0]_i_1_n_0 |                5 |             17 |         3.40 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[0]                                | Inst_TiltMazeGame/Inst_BallPhysics/pos_x_fp[31]_i_1_n_0       |                6 |             18 |         3.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/char_buffer[2]_16[0]                               | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               13 |             18 |         1.38 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/char_buffer[10]_17[0]                              | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                9 |             18 |         2.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/char_buffer[18]_18[0]                              | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               11 |             18 |         1.64 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[0]                                | Inst_TiltMazeGame/Inst_BallPhysics/pos_y_fp[31]_i_1_n_0       |                5 |             19 |         3.80 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_RandomGoalGenerator/goal_x_reg[0]                   | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                7 |             20 |         2.86 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_RandomGoalGenerator/candidate_x[0]                  |                                                               |               11 |             20 |         1.82 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_AccelUartFormatter/rate_counter[0]_i_1_n_0               |                6 |             24 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_TiltMazeGame/Inst_GameTimer/tick_counter[0]_i_1_n_0      |                6 |             24 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/calibration_done                        | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |                8 |             24 |         3.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/vel_y[0]                                |                                                               |               17 |             27 |         1.59 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_RandomGoalGenerator/lfsr_x[0]                       | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               17 |             32 |         1.88 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               15 |             34 |         2.27 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/Q[0]                                    | Inst_AccelerometerCtl/RESET_INT_reg_n_0                       |                8 |             36 |         4.50 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelUartFormatter/accel_x_reg[0]                                     | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               18 |             37 |         2.06 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_TiltMazeGame/Inst_BallPhysics/calibration_counter[0]                  | Inst_TiltMazeGame/Inst_BallPhysics/rstn_i                     |               11 |             40 |         3.64 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/sel                                     | Inst_AccelerometerCtl/ADXL_Control/ACCEL_X_SUM0               |               12 |             48 |         4.00 |
+|  Inst_ClkGen/inst/clk_100MHz_o | Inst_AccelerometerCtl/ADXL_Control/SPI_Interface/Shift_Data_Reg            |                                                               |               14 |             58 |         4.14 |
+|  Inst_ClkGen/inst/clk_100MHz_o |                                                                            |                                                               |               35 |             82 |         2.34 |
++--------------------------------+----------------------------------------------------------------------------+---------------------------------------------------------------+------------------+----------------+--------------+
+
+

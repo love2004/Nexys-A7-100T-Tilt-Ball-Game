@@ -1,0 +1,7 @@
+vhdl xil_defaultlib  \
+"../../../../hw.gen/sources_1/ip/ddr/ddr/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_top.vhd" \
+"../../../../hw.gen/sources_1/ip/ddr/ddr/user_design/rtl/ddr_mig_sim.vhd" \
+"../../../../hw.gen/sources_1/ip/ddr/ddr/user_design/rtl/ddr.vhd" \
+
+# Do not sort compile order
+nosort

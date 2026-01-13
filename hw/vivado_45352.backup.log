@@ -1,0 +1,27 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jan 12 20:14:05 2026
+# Process ID         : 45352
+# Current directory  : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw
+# Command line       : vivado.exe -mode batch -source C:\Users\zhiji\AppData\Local\Temp\vivado_build.tcl
+# Log file           : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/vivado.log
+# Journal file       : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw\vivado.jou
+# Running On         : zhijing
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 9 3950X 16-Core Processor            
+# CPU Frequency      : 3500 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 60048 MB
+# Swap memory        : 3758 MB
+# Total Virtual      : 63806 MB
+# Available Virtual  : 22700 MB
+#-----------------------------------------------------------
+source {C:\Users\zhiji\AppData\Local\Temp\vivado_build.tcl}
+# open_project "C:\Users\zhiji\OneDrive\Desktop\Nexys-A7-100T-OOB-hw.xpr\hw\hw.xpr"
+ERROR: [Coretcl 2-1982] Project file does not exist. Please provide a project file with .xpr extension. Provided: C:UserszhijiOneDriveDesktopNexys-A7-100T-OOB-hw.xprhwhw.xpr
+INFO: [Common 17-206] Exiting Vivado at Mon Jan 12 20:14:08 2026...

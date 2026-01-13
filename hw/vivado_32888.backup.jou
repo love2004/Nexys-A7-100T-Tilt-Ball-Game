@@ -1,0 +1,106 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Jan 11 15:30:59 2026
+# Process ID         : 32888
+# Current directory  : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent32924 C:\Users\zhiji\OneDrive\Desktop\Nexys-A7-100T-OOB-hw.xpr\hw\hw.xpr
+# Log file           : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/vivado.log
+# Journal file       : C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw\vivado.jou
+# Running On         : zhijing
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 9 3950X 16-Core Processor            
+# CPU Frequency      : 3500 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 60048 MB
+# Swap memory        : 3758 MB
+# Total Virtual      : 63806 MB
+# Available Virtual  : 39124 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.xpr
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+generate_target Simulation [get_files C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/ip/ddr/ddr.xci]
+export_ip_user_files -of_objects [get_files C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/ip/ddr/ddr.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/ip/ddr/ddr.xci] -directory C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.ip_user_files -ipstatic_source_dir C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.cache/compile_simlib/modelsim} {questa=C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.cache/compile_simlib/questa} {riviera=C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.cache/compile_simlib/riviera} {activehdl=C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+source Nexys4DdrUserDemo.tcl
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+add_bp {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/SPI_If.vhd} 122
+remove_bps -file {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/SPI_If.vhd} -line 122
+launch_runs impl_1 -jobs 16
+wait_on_run impl_1
+open_run synth_1 -name synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+launch_runs impl_1 -jobs 16
+wait_on_run impl_1
+convert_ips [get_files  C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/ClkGen/ip/ClkGen/ClkGen.xci]
+add_files -norecurse -scan_for_includes C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/AccelUartFormatter.vhd
+update_compile_order -fileset sources_1
+add_files -norecurse -scan_for_includes {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/UartTx.vhd C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/VgaTextOverlay.vhd}
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+launch_runs impl_1 -jobs 16
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+add_files -norecurse -scan_for_includes C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.srcs/sources_1/imports/src/hdl/CharRom.vhd
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+launch_runs impl_1 -jobs 16
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 16
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.runs/impl_1/Nexys4DdrUserDemo.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.runs/impl_1/Nexys4DdrUserDemo.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+open_run impl_1
+create_dataflow_design
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.runs/impl_1/Nexys4DdrUserDemo.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+reset_run synth_1
+launch_runs synth_1 -jobs 16
+wait_on_run synth_1
+launch_runs impl_1 -jobs 16
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 16
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.runs/impl_1/Nexys4DdrUserDemo.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/zhiji/OneDrive/Desktop/Nexys-A7-100T-OOB-hw.xpr/hw/hw.runs/impl_1/Nexys4DdrUserDemo.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+disconnect_hw_server localhost:3121
+close_sim
